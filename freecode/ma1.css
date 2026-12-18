@@ -1,0 +1,42 @@
+body {
+    background-color: rgb(133, 97, 51);
+}
+
+.block div {
+    background-color: rgb(126, 51, 126);
+    width: 150px;
+    height: 150px;
+    border-width: 2px;
+    margin: 20px;
+    border: solid;
+    transition: 2s;
+    text-wrap: wrap;
+}
+
+.block div:hover {
+    transform: translateX(20px);
+}
+
+
+.block .pune {
+    transition: all;
+    animation: movepune 3s ease-in 0s 4 alternate;
+}
+
+/* .block .pune:hover {
+    transform: translateX(800px);
+    background-color: red;
+} */
+
+@keyframes movepune {
+
+    50% {
+        transform: translateX(400px);
+        background-color: rgb(187, 143, 150);
+    }
+
+    100% {
+        transform: translateX(800px);
+        background-color: rgb(143, 173, 187);
+    }
+}
