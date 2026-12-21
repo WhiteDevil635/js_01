@@ -342,6 +342,7 @@ console.log("10) ", date5.since(date6, { largestUnit: "year" }).toString());
 
 
 // D. Temporal.PlainTime — time without date
+*/
 
 const a=Temporal.PlainTime.from("10:30:45.678")
 
@@ -368,11 +369,10 @@ console.log("8) ",t1.toString());
 
 console.log("9) ",a.round({smallestUnit:"hour"}).toString());
 
-*/
 
 // E. Temporal.PlainDateTime — date + time
 
-
+/*
 const datetime = Temporal.PlainDateTime.from("2026-12-14T10:30:45.123");
 
 console.log("1) Year:", datetime.year);
@@ -493,3 +493,4 @@ console.log("14) With:",
 );
 
 console.log("15) JSON:", duration.toJSON());
+*/

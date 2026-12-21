@@ -1,4 +1,5 @@
-;
 
-// console.log("27) ",a.findLast(5));
-// console.log("28) ",b.findLast(15));
+// const t=(arr.with(2,60));
+
+// console.log(t)
+// console.log(arr);

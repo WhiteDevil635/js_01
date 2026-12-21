@@ -10,6 +10,15 @@ const dc_heros=["superman","flash","batman"]
 // const a=marvel_heros.concat(dc_heros);
 // console.log(a);
 
+
+const a = [1, 2];
+const b = [3, 4];
+const c = [5, 6];
+
+const result = a.concat(b, c);
+
+console.log(result);
+
 const all_new_heros=[...marvel_heros,...dc_heros]
 // console.log(all_new_heros);
 
