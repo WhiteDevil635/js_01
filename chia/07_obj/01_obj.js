@@ -19,9 +19,21 @@ console.log("4) ",jsu["fullname"]);
 console.log("5) ",jsu[mysym]);
 
 
-// editing data
+
+// Adding
+jsu.date=22-12-2026 
+
+
+//Updating data
 jsu.email="aftab@gmail.com" 
 console.log("6) ",jsu["email"]);
+
+
+// Deleting
+delete jsu.name;
+
+console.log(jsu);
+
 
 //  freezing data values 
 // Object.freeze(jsu)
@@ -36,7 +48,7 @@ console.log("9) ",jsu.greeting());
 
 
 // using string interpolation 
-
+// 4. Objects can contain functions (Methods)
 jsu.greeting2=function(){
     console.log("11) "+`Hello JS , ${this.name} user`)
 }
