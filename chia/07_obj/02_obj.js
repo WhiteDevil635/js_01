@@ -1,14 +1,13 @@
 // const tinderUser=new Object() // singelton object
 
+/*
 const tinderUser={}
 tinderUser.id="123abc"
 tinderUser.name="Sammy"
 tinderUser.isLoggedIn=false
 
 console.log("1) ",tinderUser);
-/*
 
-*/
 // 5. Nested objects
 
 const regularUser={
@@ -59,11 +58,6 @@ console.log("10) ",Object.entries(tinderUser));
 
 
 console.log("11) ",tinderUser.hasOwnProperty('isLoggedIn'));
-
-
-
-
-
 
 
 class Singleton {
@@ -119,3 +113,41 @@ console.log("14) ",obj1 === obj2);
 
 // console.log(user1.name); // Aftab
 // console.log(user2.name); // Aftab
+
+*/
+
+
+
+// Object Destructuring
+
+ 
+const course={
+    coursename:"js in hindi",
+    price:"999",
+    courseInstructor:"hitesh",
+    duration: "3 months",
+    platform: "youtube"
+}
+
+// course.courseInstructor
+
+// const {courseInstructor}=course     //Normal destructuring
+// const {courseInstructor:instr}=course   //Destructuring with renaming
+
+// console.log(courseInstructor)
+
+
+// console.log(instr);
+
+// const {coursename, age = 18} = course;  //Extract with default
+
+const {
+    coursename,
+    price,
+    courseInstructor, // Extract multiple properties
+    duration,
+    platform
+} = course;
+
+console.log(coursename);
+console.log(age);
